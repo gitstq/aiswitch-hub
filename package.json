@@ -1,0 +1,58 @@
+{
+  "name": "aiswitch-hub",
+  "version": "1.0.0",
+  "description": "AI CLI工具统一管理平台 - 智能路由、成本监控、一键切换",
+  "main": "dist/index.js",
+  "bin": {
+    "aiswitch": "dist/cli.js",
+    "ash": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "claude",
+    "gemini",
+    "codex",
+    "openai",
+    "manager",
+    "router",
+    "cost-monitor"
+  ],
+  "author": "AI Switch Hub Team",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "boxen": "^5.1.2",
+    "fs-extra": "^11.2.0",
+    "axios": "^1.6.2",
+    "node-cron": "^3.0.3",
+    "table": "^6.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "@types/inquirer": "^8.2.10",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node-cron": "^3.0.11",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.11",
+    "ts-jest": "^29.1.1",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.14.0",
+    "@typescript-eslint/parser": "^6.14.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
